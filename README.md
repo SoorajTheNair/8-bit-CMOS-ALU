@@ -57,7 +57,7 @@ Conditional input inversion enables NAND, NOR, XNOR and subtraction without requ
 
 ### Mirror Full Adder
 
-![Mirror Full Adder](Schematics/Mirror Adder.png)
+![Mirror Full Adder](Schematics/Mirror_Adder.png)
 
 ### Transmission Gate Multiplexer
 
@@ -69,7 +69,7 @@ The 1-bit ALU consists of two input inversion multiplexers, three logic gates, a
 
 The input multiplexers conditionally invert operands A and B. The processed operands are supplied to the logical and arithmetic units in parallel. The output multiplexer selects the required operation.
 
-![1-bit ALU Schematic](Schematics/1bit ALU Schematic.png)
+![1-bit ALU Schematic](Schematics/1bit_ALU_Schematic.png)
 
 ### Operation Selection Table
 
@@ -94,7 +94,7 @@ The carry output of each stage is directly connected to the carry input of the n
 
 Subtraction is implemented using two's complement arithmetic, allowing the same carry chain to be reused for addition and subtraction.
 
-![8-bit ALU Schematic](Schematics/8bit ALU Schematic.png)
+![8-bit ALU Schematic](Schematics/8bit_ALU_Schematic.png)
 
 ## Functional Verification
 
@@ -117,7 +117,7 @@ All operands and results are represented in hexadecimal.
 | SUB | 80 | 01 | 7F | 1 |
 | SUB | 00 | 01 | FF | 0 |
 
-![8-bit Functional Verification](Simulation Results/8_bit_ALU/8Bit ALU Waveforms.png)
+![8-bit Functional Verification](Simulation Results/8_bit_ALU/8Bit_ALU_Waveforms.png)
 
 The test vectors cover logical operations, addition overflow beyond eight bits and subtraction with and without unsigned borrow.
 
@@ -148,7 +148,7 @@ Detailed numerical results, simulation conditions and waveforms are provided in 
 
 ## Project Documentation
 
-[View the detailed project report](documentation/CMOS_ALU_Report.pdf)
+[View the detailed project report](Documentation/ALU_Design_Report.pdf)
 
 Simulation stimuli:
 
