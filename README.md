@@ -94,7 +94,7 @@ The carry output of each stage is directly connected to the carry input of the n
 
 Subtraction is implemented using two's complement arithmetic, allowing the same carry chain to be reused for addition and subtraction.
 
-![8-bit ALU Schematic](Schematics/8bit_ALU_Schematic.png)
+![8-bit ALU Schematic](Schematics/8Bit_ALU_Schematic.png)
 
 ## Functional Verification
 
