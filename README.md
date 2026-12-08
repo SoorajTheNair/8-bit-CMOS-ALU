@@ -117,7 +117,7 @@ All operands and results are represented in hexadecimal.
 | SUB | 80 | 01 | 7F | 1 |
 | SUB | 00 | 01 | FF | 0 |
 
-![8-bit Functional Verification](Simulation Results/8_bit_ALU/8Bit_ALU_Waveforms.png)
+![8-bit Functional Verification](Simulation_Results/8_bit_ALU/8Bit_ALU_Waveforms.png)
 
 The test vectors cover logical operations, addition overflow beyond eight bits and subtraction with and without unsigned borrow.
 
